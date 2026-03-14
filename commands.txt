@@ -18,5 +18,9 @@
   sudo usermod -aG docker $USER
   than do refresh using command ----> newgroup docker
 ===========================================================================================
+-- docker inspect 
+==============================================================================================
+to remove all unused docker volumer
+--docker volume prune
     
 
